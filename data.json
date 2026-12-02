@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-01T04:18:04Z",
+  "last_updated": "2026-12-02T01:45:17Z",
   "last_reset": "2026-11-29T05:27:23Z",
   "tenders": [
+    {
+      "title": "Concurso público: Construcción a riesgo (CMAR) - Edificio CAF Chile",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-la-contratacion-de-servicios-de-construccion-bajo-modalidad-de-construction-management-at-risk-cmar-edificio-caf-chile/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇨🇱 Chile",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "ebf86d90-303",
+      "added_at": "2026-12-02T01:45:17Z"
+    },
     {
       "title": "Licitación para rehabilitar redes eléctricas en República Dominicana",
       "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/licitacion-para-rehabilitar-redes-electricas-en-republica-dominicana/",
