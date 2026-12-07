@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-07T18:52:03Z",
+  "last_updated": "2026-12-07T23:28:22Z",
   "last_reset": "2026-12-06T05:39:44Z",
   "tenders": [
+    {
+      "title": "Concurso Público para la Remodelación de la OP CAF Honduras",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-servicios-de-diseno-y-construccion-para-la-remodelacion-de-la-op-caf-honduras-1/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇭🇳 Honduras",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "e9937075-a76",
+      "added_at": "2026-12-07T23:28:22Z"
+    },
     {
       "title": "Среща на върха на EIT по въпросите на здравеопазването",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/events/40050bg",
