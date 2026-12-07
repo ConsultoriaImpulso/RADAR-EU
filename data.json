@@ -1,7 +1,35 @@
 {
-  "last_updated": "2026-12-06T21:33:00Z",
+  "last_updated": "2026-12-07T18:52:03Z",
   "last_reset": "2026-12-06T05:39:44Z",
   "tenders": [
+    {
+      "title": "Среща на върха на EIT по въпросите на здравеопазването",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/events/40050bg",
+      "platform": "Portal de Financiación y Licitaciones de la UE (F&T Portal · SEDIA)",
+      "sub_platform": "EU Funding & Tenders (EU)",
+      "description": "Programa: EU. ID: ",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "3243b3f2-6a2",
+      "added_at": "2026-12-07T18:52:03Z"
+    },
+    {
+      "title": "International Fair of Innovation and Technology-Enabled Care Services (FITECU 2027)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/events/40146bg",
+      "platform": "Portal de Financiación y Licitaciones de la UE (F&T Portal · SEDIA)",
+      "sub_platform": "EU Funding & Tenders (EU)",
+      "description": "Programa: EU. ID: ",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "99bee2b0-7c1",
+      "added_at": "2026-12-07T18:52:03Z"
+    },
     {
       "title": "Convocatoria: diseños para reducir el agua no facturada en Barbados",
       "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/convocatoria-para-elaborar-disenos-de-ingenieria-que-reduzcan-el-agua-no-facturada-en-barbados/",
