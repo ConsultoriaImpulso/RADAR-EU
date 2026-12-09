@@ -1,7 +1,49 @@
 {
-  "last_updated": "2026-12-09T00:24:21Z",
+  "last_updated": "2026-12-09T20:18:01Z",
   "last_reset": "2026-12-06T05:39:44Z",
   "tenders": [
+    {
+      "title": "Concurso público: Construcción a riesgo (CMAR) - Edificio CAF Colombia",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-la-contratacion-de-servicios-de-construccion-bajo-modalidad-de-construction-management-at-risk-cmar-edificio-caf-colombia/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇨🇴 Colombia",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "7871066c-00a",
+      "added_at": "2026-12-09T20:18:01Z"
+    },
+    {
+      "title": "Elaboración de estudios de preinversión en residuos sólidos en Perú",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/elaboracion-estudios-de-preinversion-para-la-formulacion-de-proyectos-de-inversion-en-el-manejo-integral-de-residuos-solidos-en-municipalidades-priorizadas-de-peru/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇵🇪 Perú",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "1515f4b3-871",
+      "added_at": "2026-12-09T20:18:01Z"
+    },
+    {
+      "title": "Supervisión de estudios de preinversión en residuos sólidos en Perú",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/supervision-estudios-de-preinversion-proyectos-de-inversion-en-el-manejo-integral-de-residuos-solidos-peru/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇵🇪 Perú",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "ab393bcd-e3a",
+      "added_at": "2026-12-09T20:18:01Z"
+    },
     {
       "title": "Concurso Público para la Remodelación de la OP CAF Honduras",
       "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-servicios-de-diseno-y-construccion-para-la-remodelacion-de-la-op-caf-honduras-1/",
