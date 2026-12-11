@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-11T06:50:58Z",
+  "last_updated": "2026-12-11T23:04:00Z",
   "last_reset": "2026-12-06T05:39:44Z",
   "tenders": [
+    {
+      "title": "Student Venture Builder (SVB) Open Call",
+      "url": "https://www.eiturbanmobility.eu/call-for-proposals/student-venture-builder-svb-open-call/",
+      "platform": "Instituto Europeo de Innovación y Tecnología – Movilidad Urbana (EIT Urban Mobility)",
+      "sub_platform": "Otras convocatorias abiertas",
+      "description": "EIT Urban Mobility is launching the Student Venture Builder (SVB) Open Call to identify and support an experienced...",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "smart",
+      "type": "beca",
+      "id": "0f61aa4f-28a",
+      "added_at": "2026-12-11T23:04:00Z"
+    },
     {
       "title": "Concurso público: Construcción a riesgo (CMAR) - Edificio CAF Colombia",
       "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-la-contratacion-de-servicios-de-construccion-bajo-modalidad-de-construction-management-at-risk-cmar-edificio-caf-colombia/",
