@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-14T04:41:34Z",
+  "last_updated": "2026-12-15T01:04:12Z",
   "last_reset": "2026-12-13T11:30:34Z",
   "tenders": [
+    {
+      "title": "Concurso público para servicios de limpieza en la sede CAF",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-servicios-de-limpieza-y-jardineria-en-la-sede-caf-en-caracas-venezuela/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🌎 Regional LATAM",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "7e7ae861-c6b",
+      "added_at": "2026-12-15T01:04:12Z"
+    },
     {
       "title": "Convocatoria: diseños para reducir el agua no facturada en Barbados",
       "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/convocatoria-para-elaborar-disenos-de-ingenieria-que-reduzcan-el-agua-no-facturada-en-barbados/",
