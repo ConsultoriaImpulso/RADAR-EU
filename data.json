@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-16T06:50:06Z",
+  "last_updated": "2026-12-16T16:53:54Z",
   "last_reset": "2026-12-13T11:30:34Z",
   "tenders": [
+    {
+      "title": "Convocatoria para fortalecer el sector forestal de Costa Rica",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/caf-busca-firmas-consultoras-para-fortalecer-la-cadena-de-valor-de-la-madera-en-costa-rica/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇨🇷 Costa Rica",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "bf104a58-171",
+      "added_at": "2026-12-16T16:53:54Z"
+    },
     {
       "title": "Concurso público: Construcción a riesgo (CMAR) - Edificio CAF Chile",
       "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-la-contratacion-de-servicios-de-construccion-bajo-modalidad-de-construction-management-at-risk-cmar-edificio-caf-chile/",
