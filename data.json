@@ -1,7 +1,49 @@
 {
-  "last_updated": "2026-12-15T11:01:31Z",
+  "last_updated": "2026-12-16T02:04:17Z",
   "last_reset": "2026-12-13T11:30:34Z",
   "tenders": [
+    {
+      "title": "Concurso público: Construcción a riesgo (CMAR) - Edificio CAF Chile",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-la-contratacion-de-servicios-de-construccion-bajo-modalidad-de-construction-management-at-risk-cmar-edificio-caf-chile/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇨🇱 Chile",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "181546a0-1e7",
+      "added_at": "2026-12-16T02:04:17Z"
+    },
+    {
+      "title": "Elaboración de estudio de riego para agricultura familiar en Perú",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/elaboracion-del-estudio-de-preinversion-a-nivel-de-perfil-del-programa-de-infraestructura-de-riego-para-la-pequena-y-mediana-agricultura-familiar-peru/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇵🇪 Perú",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "a15ba1a0-0ab",
+      "added_at": "2026-12-16T02:04:17Z"
+    },
+    {
+      "title": "Supervisión de estudio de riego para agricultura familiar en Perú",
+      "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/supervision-de-la-elaboracion-del-estudio-de-preinversion-del-programa-de-infraestructura-de-riego-para-la-pequena-y-mediana-agricultura-familiar-peru/",
+      "platform": "Banco de Desarrollo de América Latina y el Caribe (CAF)",
+      "sub_platform": "Convocatorias abiertas",
+      "description": "🇵🇪 Perú",
+      "date": null,
+      "deadline": null,
+      "budget": null,
+      "topic": "other",
+      "type": "opencall",
+      "id": "4251fa1a-cd9",
+      "added_at": "2026-12-16T02:04:17Z"
+    },
     {
       "title": "Concurso público para servicios de limpieza en la sede CAF",
       "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/concurso-publico-para-servicios-de-limpieza-y-jardineria-en-la-sede-caf-en-caracas-venezuela/",
